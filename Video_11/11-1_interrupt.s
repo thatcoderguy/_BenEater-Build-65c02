@@ -73,7 +73,7 @@ init:
   ;;; loop for printing counter continuously ;;;
   ;;; algorithm for binary division included ;;;
 loop:
-  LDA #%00000001 ; Cursor back to home and overwrite
+  LDA #%00000010 ; Cursor back to home and overwrite
   JSR lcd_send_instruction
 
   ;;; initialization ;;;
@@ -203,7 +203,7 @@ lcd_print_char:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA

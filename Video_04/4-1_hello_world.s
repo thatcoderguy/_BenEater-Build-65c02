@@ -72,7 +72,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -82,7 +82,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -92,7 +92,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -102,7 +102,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -112,7 +112,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -122,7 +122,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -132,7 +132,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -142,7 +142,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -152,7 +152,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -162,7 +162,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -172,7 +172,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -182,7 +182,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA
@@ -192,7 +192,7 @@ init:
   ; sending data protocol
   LDA #RS ; clear dummy data protocol, just in case
   STA PORTA
-  LDA #E ; send data
+  LDA #(RS | E) ; send data
   STA PORTA
   LDA #RS ; clear data protocol
   STA PORTA

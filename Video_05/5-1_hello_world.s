@@ -93,7 +93,7 @@ lcd_send_instruction:
   ; sending instruction protocol
   LDA #0 ; clear dummy setting protocol, just in case
   STA PORTA
-  LDA #E ; send instruction
+  LDA #(RS | E) ; send instruction
   STA PORTA
   LDA #0 ; clear setting protocol
   STA PORTA
