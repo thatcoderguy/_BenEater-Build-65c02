@@ -165,7 +165,7 @@ lcd_print_char:
   STA PORTB
   ORA #E ; send data
   STA PORTB
-  ORA #E ; clear data protocol
+  EOR #E ; clear data protocol
   STA PORTB
 
   PLA
@@ -177,7 +177,7 @@ lcd_print_char:
   STA PORTB
   ORA #E ; send data
   STA PORTB
-  ORA #E ; clear data protocol
+  EOR #E ; clear data protocol
   STA PORTB
 
   RTS ; return from subrutine

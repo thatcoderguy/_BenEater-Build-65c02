@@ -215,7 +215,7 @@ lcd_send_instruction:
   STA PORTB ; clear dummy setting protocol, just in case
   ORA #E ; send instruction
   STA PORTB
-  ORA #E ; clear setting protocol
+  EOR #E ; clear setting protocol
   STA PORTB
 
   PLA
@@ -227,7 +227,7 @@ lcd_send_instruction:
   STA PORTB ; clear dummy setting protocol, just in case
   ORA #E ; send instruction
   STA PORTB
-  ORA #E ; clear setting protocol
+  EOR #E ; clear setting protocol
   STA PORTB
 
   ; PLA ; pull value in Stack to Accumulator if needed
