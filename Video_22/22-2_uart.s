@@ -99,7 +99,7 @@ uart_rx_wait_loop:
 
   JSR uart_send_char ; echo
 
-  JMP rx_wait
+  JMP uart_rx_wait_loop
 
 uart_send_char:
   STA ACIA_DATA ; we gonna trasmit it

@@ -81,7 +81,7 @@ rx_wait_loop:
   ; print received data onto LCD monitor
   LDA ACIA_DATA
   JSR lcd_print_char
-  JMP rx_wait
+  JMP rx_wait_loop
 
 lcd_init:
   ; sending instruction protocol
