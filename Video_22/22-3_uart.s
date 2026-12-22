@@ -155,7 +155,7 @@ lcd_send_instruction:
   STA PORTB ; clear dummy setting protocol, just in case
   ORA #E ; send instruction
   STA PORTB
-  ORA #E ; clear setting protocol
+  EOR #E ; clear setting protocol
   STA PORTB
 
   PLA
@@ -167,7 +167,7 @@ lcd_send_instruction:
   STA PORTB ; clear dummy setting protocol, just in case
   ORA #E ; send instruction
   STA PORTB
-  ORA #E ; clear setting protocol
+  EOR #E ; clear setting protocol
   STA PORTB
 
   ; PLA ; pull value in Stack to Accumulator if needed
@@ -190,7 +190,7 @@ lcd_print_char:
   STA PORTB
   ORA #E ; send data
   STA PORTB
-  ORA #E ; clear data protocol
+  EOR #E ; clear data protocol
   STA PORTB
 
   PLA
@@ -202,7 +202,7 @@ lcd_print_char:
   STA PORTB
   ORA #E ; send data
   STA PORTB
-  ORA #E ; clear data protocol
+  EOR #E ; clear data protocol
   STA PORTB
 
   RTS ; return from subrutine
