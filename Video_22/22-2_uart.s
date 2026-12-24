@@ -108,7 +108,7 @@ uart_send_char:
   ; check transmiter data buffer is full or not
 uart_tx_wait_loop:
   LDA ACIA_STATUS
-  AND #10 ; check tx buffer status flag
+  AND #$10 ; check tx buffer status flag
   BEQ uart_tx_wait_loop
   
   PLA ; if transmiter data register is not full, get our data to transmit
