@@ -167,6 +167,7 @@ lcd_send_instruction:
 lcd_print_char:
   JSR lcd_check_busy_flag ; wait for previous instruction does one's job done
   PHA
+  PHA
 
   ; need to write twice, because we are in 4-bits mode
   ; Send high 4 bits to Accumulator
@@ -194,6 +195,8 @@ lcd_print_char:
   STA PORTB
   EOR #E ; clear data protocol
   STA PORTB
+
+  PLA
 
   RTS ; return from subrutine
 
