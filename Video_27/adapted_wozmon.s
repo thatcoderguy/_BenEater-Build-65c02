@@ -32,7 +32,7 @@ RESET:          CLD             ; Clear decimal arithmetic mode.
                 STA ACIA_CTRL
                 ; make trick to get rid of 1-line code (LDY, 0B->8B)
                 LDY #$89        ; parity mode disable, not use echo mode, disable interrupt, IRQB enable, data terminal ready although we don't use it
-                STA ACIA_CMD
+                STY ACIA_CMD
 
 NOTCR:          CMP #$80        ; Backspace key?
                 BEQ BACKSPACE   ; Yes.
