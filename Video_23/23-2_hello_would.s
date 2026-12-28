@@ -32,7 +32,7 @@ RS = %00010000
 init:
   ;;; set data directions ;;;
   ; set all pins on port B to output(to LCD monitor)
-  LDA #%FF
+  LDA #$FF
   STA DDRB
 
   ;;; set initial setting for display of LCD monitor ;;;
@@ -181,18 +181,3 @@ check_busy_flag_loop:
   PLA ; pull value in Stack to Accumulator
 
   RTS
-
-  ;;; interrupt handlers ;;;
-nmi_handler:
-
-  RTI ; return from interrupt
-
-irq_handler:
-
-  RTI ; return from interrupt
-
-  ; from 0xFFFC we save 0x00 and 0x80 which is starting execution address
-  .org $FFFA
-  .word nmi_handler
-  .word init
-  .word irq_handler
