@@ -60,6 +60,31 @@ halt:
 message: .asciiz "Hello, would!"
 
 lcd_init:
+  ; send 3 reset pulses to force LCD into 8-bit state (in case it was set to a broken state)
+  ; sending instruction protocol
+  LDA #%00000011 ;pulse to set to known state 
+  STA PORTB
+  ORA #E ; send instruction
+  STA PORTB
+  AND #%00001111 ; clear setting protocol
+  STA PORTB
+
+  ; sending instruction protocol
+  LDA #%00000011 ;pulse to set to known state 
+  STA PORTB
+  ORA #E ; send instruction
+  STA PORTB
+  AND #%00001111 ; clear setting protocol
+  STA PORTB
+
+  ; sending instruction protocol
+  LDA #%00000011 ;pulse to set to known state
+  STA PORTB
+  ORA #E ; send instruction
+  STA PORTB
+  AND #%00001111 ; clear setting protocol
+  STA PORTB
+
   ; sending instruction protocol
   LDA #%00000010 ; set 4-bits mode
   STA PORTB
