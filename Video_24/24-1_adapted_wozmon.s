@@ -2,8 +2,8 @@
 ;  Written by Steve Wozniak in 1976 and adapted & introduced by Ben Eater in 2023
 ;  Some annotations added by PajaritoMoyqi
 
-.org $8000
-.org $FF00
+		.org $8000
+		.org $FF00
 
 ; Page 0 Variables
 XAML            = $24           ;  Last "opened" location Low
@@ -28,7 +28,7 @@ RESET:          CLD             ; Clear decimal arithmetic mode.
                 STA ACIA_CTRL
                 ; make trick to get rid of 1-line code (LDY, 0B->8B)
                 LDY #$8B        ; parity mode disable, not use echo mode, disable interrupt, IRQB disable, data terminal ready although we don't use it
-                STA ACIA_CMD
+                STY ACIA_CMD
 
 NOTCR:          CMP #$80        ; Backspace key?
                 BEQ BACKSPACE   ; Yes.
