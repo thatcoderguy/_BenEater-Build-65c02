@@ -19,7 +19,7 @@ MODE            = $2B           ;  $00=XAM, $74=STOR, $B8=BLOCK XAM
 
 ;; Now it is defined in 'bios.s' which is linked to this file
 ; Other Variables
-; IN              = $0200         ;  Input buffer to $027F
+IN              = $0200         ;  Input buffer to $027F
 ; ACIA_DATA       = $5000         ;  data RT register
 ; ACIA_STATUS     = $5001         ;  status register
 ; ACIA_CMD        = $5002         ;  command register
