@@ -220,3 +220,11 @@ Also, you'd better(but not necessarily) watch together "How Wozniak’s code for
 <strong>All changed codes</strong> from [original codes](https://github.com/mist64/msbasic "msbasic") are included.
 
 Only adapted_wozmon.s, bios.s, defines_eater.s and eater.cfg has been changed from previous video.
+
+### Video 29_Pateron
+
+<strong>All changed codes</strong> from [original codes](https://github.com/mist64/msbasic "msbasic") are included.
+
+Only bios.s from previous video.
+
+bios.s has been updated to support RTS/CTS RS232 flow control
